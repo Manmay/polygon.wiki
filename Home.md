@@ -7,7 +7,7 @@ What I need to install before checking out the code?
 How to check out the code to my local machine ?
 - open command prompt
 - move to the directory of your choice ex: "cd workspace"
-- execute the command "git clone "
+- execute the command "git clone https://github.com/Manmay/polygon.git"
 
 How to build the project on my local machine ?
 - open command prompt

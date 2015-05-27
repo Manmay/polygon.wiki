@@ -5,6 +5,7 @@ What I need to install before checking out the code?
 - maven
 
 How to configure git after installation ?
+
 Setup your git-hub username and email after installation
  - git config --global user.name "Manmay"
  - git config --global user.email manmay.e.mohanty@gmail.com

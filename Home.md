@@ -10,17 +10,17 @@ Welcome to the polygon wiki!
  - git config --global user.email manmay.e.mohanty@gmail.com
 
 **How to check out the code to my local machine ?**
-- open command prompt
+- open git bash
 - move to the directory of your choice ex: "cd workspace"
 - execute the command "git clone https://github.com/Manmay/polygon.git"
 
 **How to build the project on my local machine ?**
-- open command prompt
+- open git bash
 - move to the directory where you checked out the code  ex : "cd workspace/polygon"
 - execute the maven command to build "mvn clean install"
 
 **How to start the application locally ?**
-- open command prompt
+- open git bash
 - build the project as mentioned above
 - execute the maven command "mvn spring-boot:run"
 

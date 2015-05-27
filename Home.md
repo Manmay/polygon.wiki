@@ -1,0 +1,30 @@
+Welcome to the polygon wiki!
+
+What I need to install before checking out the code?
+- git
+- maven
+
+How to check out the code to my local machine ?
+- open command prompt
+- move to the directory of your choice ex: "cd workspace"
+- execute the command "git clone "
+
+How to build the project on my local machine ?
+- open command prompt
+- move to the directory where you checked out the code  ex : "cd workspace/polygon"
+- execute the maven command to build "mvn clean install"
+
+How to start the application locally ?
+- open command prompt
+- build the project as mentioned above
+- execute the maven command "mvn spring-boot:run"
+
+How to ensure application started successfully ?
+- Open a browser on you machine
+- Put "http://localhost:8080" on the address bar
+- If it will prompt you to login then application started successfully
+- Otherwise you can check the console if any error occured
+
+How to stop the application running locally ?
+- Press Ctrl+C in the command prompt where it is running
+

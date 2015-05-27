@@ -4,6 +4,11 @@ What I need to install before checking out the code?
 - git
 - maven
 
+How to configure git after installation ?
+Setup your git-hub username and email after installation
+ - git config --global user.name "Manmay"
+ - git config --global user.email manmay.e.mohanty@gmail.com
+
 How to check out the code to my local machine ?
 - open command prompt
 - move to the directory of your choice ex: "cd workspace"

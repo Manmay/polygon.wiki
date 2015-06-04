@@ -34,6 +34,6 @@ git status
 
 [Learn Git](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
 
-[Learn SCM With Git](http://www.git-tower.com/learn/git/ebook/)
+[Learn SCM With Git](http://www.git-tower.com)
 
 [Download Git Bash](https://git-scm.com/downloads)

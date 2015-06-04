@@ -38,4 +38,4 @@ Welcome to the polygon wiki!
   Application provides a nice UI to discover and test the APIs exposed by it.
   We call it "sandbox".  To discover and test the APIs exposed by the application start the application 
   and access the sandbox page with the URL 
-  [http://localhost:8080/api/index.html](http://localhost:8080/sandbox/index.html)
+  [http://localhost:8080/api/index.html](http://localhost:8080/api/index.html)

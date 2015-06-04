@@ -33,3 +33,8 @@ Welcome to the polygon wiki!
 **How to stop the application running locally ?**
 - Press Ctrl+C in the command prompt where it is running
 
+**How to discover and test the REST APIs exposed by the application ?
+- Swagger is configured with the application to make documentation and testing of APIs easier.
+  Application provides a nice UI to test to discover and test the APIs exposed by it.
+  We call it "sandbox".  To discover and test the APIs exposed by the application start the application 
+  and access the sandbox page with the URL -> http://localhost:8080/sandbox/index.html

@@ -1,4 +1,4 @@
-Best Practices :
+## Best Practices :
 
 Pull the code from remote repository daily before you start your work
 
@@ -14,7 +14,7 @@ Build your code with running the test cases before you push to remote repository
 
 Do not push the code if build is broken on your local machine
 
-Commands :
+## Commands :
 
 git clone <git repository url>
 

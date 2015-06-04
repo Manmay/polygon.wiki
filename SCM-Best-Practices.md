@@ -28,4 +28,8 @@ git pull
 
 git status
 
+##Useful Links
+
 [Learn Git](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
+
+[Download Git Bash](https://git-scm.com/downloads)

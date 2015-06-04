@@ -1,6 +1,7 @@
 ## Best Practices :
 
 [Git Best Practices](http://www.git-tower.com/learn/git/ebook/command-line/appendix/best-practices)
+
 Pull the code from remote repository daily before you start your work
 
 Commit your changes regularly, after you are done with some meaning full changes to the code base

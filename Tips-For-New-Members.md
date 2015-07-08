@@ -1,4 +1,5 @@
 - Create an account in git-hub and send your user name to Manmay
 - Create an account in trello and send your username to Manmay
+- Install whatsapp on your mobile and ask Binod to add you to the group
 - Install JDK, git-bash, maven and any maven based IDE on your machine
 - Follow the guide in wiki to check-out the code from git-hub and run it on your local machine

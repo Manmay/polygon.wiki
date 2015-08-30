@@ -39,3 +39,9 @@ Welcome to the polygon wiki!
   We call it "sandbox".  To discover and test the APIs exposed by the application start the application 
   and access the sandbox page with the URL 
   [http://localhost:8080/api/index.html](http://localhost:8080/api/index.html)
+
+
+**How to run polygon with a specific profile ?**
+- with maven : mvn spring-boot:run   -Dspring.profiles.active={profile}
+- with java  : java -jar polygon.*.jar -Dspring.profiles.active={profile}
+Current Profiles : test

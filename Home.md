@@ -43,6 +43,6 @@ Welcome to the polygon wiki!
 
 **How to run polygon with a specific profile ?**
 - with maven : mvn spring-boot:run   -Dspring.profiles.active={profile}
-- with java  : java -jar polygon.*.jar -spring.profiles.active={profile}
+- with java  : java -jar polygon.*.jar --spring.profiles.active={profile}
 
 Current Profiles : test,dev

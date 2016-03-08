@@ -48,7 +48,9 @@ Welcome to the polygon wiki!
 Current Profiles : test,dev
 
 If we have error in running the application by OutOfMemory: java heap space
-screen java -Xmx700m -jar polygon-0.0.1-SNAPSHOT.jar --spring.profiles.active=test &
+
+
+command:  screen java -Xmx700m -jar polygon-0.0.1-SNAPSHOT.jar --spring.profiles.active=test &
 
 It will increase the space to 700MB which help the application to start up.
 
